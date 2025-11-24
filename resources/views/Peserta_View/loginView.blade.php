@@ -19,7 +19,7 @@
                         <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center">
                             <span class="text-white text-2xl">🏛️</span>
                         </div>
-                        <div class="w-16 h-16 bg-yellow-500 rounded-full flex items-center justify-center">
+                        <div class="w-16 h-16 bg-ygitellow-500 rounded-full flex items-center justify-center">
                             <span class="text-white text-2xl">👑</span>
                         </div>
                     </div>
