@@ -23,7 +23,7 @@
                             <span class="text-white text-2xl">👑</span>
                         </div>
                     </div>
-                    <p class="text-gray-700 text-sm">Banner Kupon</p>
+                    <p class="text-gray-700 text-sm">Banner saja</p>
 
                 </div>
             </div>
